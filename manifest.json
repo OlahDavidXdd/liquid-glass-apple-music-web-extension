@@ -1,0 +1,7 @@
+{
+  "manifest_version": 3,
+  "name": "Liquid Glass for Apple Music",
+  "version": "2.0",
+  "description": "Replaces music.apple.com's blur effects with real liquid-glass refraction. Site design untouched.",
+  "content_scripts": [{ "matches": ["https://music.apple.com/*"], "js": ["content.js"], "run_at": "document_idle" }]
+}
