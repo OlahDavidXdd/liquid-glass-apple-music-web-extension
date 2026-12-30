@@ -1,0 +1,9 @@
+# Local OS/editor clutter
+.DS_Store
+Thumbs.db
+*.swp
+
+# Local extension packaging output
+/dist/
+/*.crx
+/*.pem
